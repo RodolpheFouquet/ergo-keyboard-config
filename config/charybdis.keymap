@@ -13,57 +13,51 @@
 #include "zmk-helpers/unicode-chars/french.dtsi"
 #include "zmk-helpers/unicode-chars/currency.dtsi"
 
-// Key position labels for 3x6 + 8-thumb Charybdis (44 keys)
-#define LT5  0
-#define LT4  1
-#define LT3  2
-#define LT2  3
-#define LT1  4
-#define LT0  5
-#define RT0  6
-#define RT1  7
-#define RT2  8
-#define RT3  9
-#define RT4 10
-#define RT5 11
+// Key position labels for 3x5 + 8-thumb Charybdis Nano (38 keys)
+#define LT4  0
+#define LT3  1
+#define LT2  2
+#define LT1  3
+#define LT0  4
+#define RT0  5
+#define RT1  6
+#define RT2  7
+#define RT3  8
+#define RT4  9
 
-#define LM5 12
-#define LM4 13
-#define LM3 14
-#define LM2 15
-#define LM1 16
-#define LM0 17
-#define RM0 18
-#define RM1 19
-#define RM2 20
-#define RM3 21
-#define RM4 22
-#define RM5 23
+#define LM4 10
+#define LM3 11
+#define LM2 12
+#define LM1 13
+#define LM0 14
+#define RM0 15
+#define RM1 16
+#define RM2 17
+#define RM3 18
+#define RM4 19
 
-#define LB5 24
-#define LB4 25
-#define LB3 26
-#define LB2 27
-#define LB1 28
-#define LB0 29
-#define RB0 30
-#define RB1 31
-#define RB2 32
-#define RB3 33
-#define RB4 34
-#define RB5 35
+#define LB4 20
+#define LB3 21
+#define LB2 22
+#define LB1 23
+#define LB0 24
+#define RB0 25
+#define RB1 26
+#define RB2 27
+#define RB3 28
+#define RB4 29
 
-#define LH2 36
-#define LH1 37
-#define LH0 38
-#define RH0 39
-#define RH1 40
-#define LH4 41
-#define LH3 42
-#define RH2 43
+#define LH2 30
+#define LH1 31
+#define LH0 32
+#define RH0 33
+#define RH1 34
+#define LH4 35
+#define LH3 36
+#define RH2 37
 
-#define KEYS_L LT5 LT4 LT3 LT2 LT1 LT0 LM5 LM4 LM3 LM2 LM1 LM0 LB5 LB4 LB3 LB2 LB1 LB0
-#define KEYS_R RT0 RT1 RT2 RT3 RT4 RT5 RM0 RM1 RM2 RM3 RM4 RM5 RB0 RB1 RB2 RB3 RB4 RB5
+#define KEYS_L LT4 LT3 LT2 LT1 LT0 LM4 LM3 LM2 LM1 LM0 LB4 LB3 LB2 LB1 LB0
+#define KEYS_R RT0 RT1 RT2 RT3 RT4 RM0 RM1 RM2 RM3 RM4 RB0 RB1 RB2 RB3 RB4
 #define THUMBS LH4 LH3 LH2 LH1 LH0 RH0 RH1 RH2
 
 #define BASE 0
@@ -233,44 +227,44 @@ ZMK_TAP_DANCE(num_dance, bindings = <&num_word NUM>, <&sl NUM>;
         default_layer {
             display-name = "Base";
             bindings = <
-&kp TAB     &kp Q        &kp W        &kp E         &kp R         &kp T        &kp Y      &kp U         &kp I         &kp O        &kp P            &kp BSPC
-&kp LSHIFT  &hml LGUI A  &hml LALT S  &hml LCTRL D  &hml LSHFT F  &kp G        &kp H      &hmr RSHFT J  &hmr LCTRL K  &hmr LALT L  &hmr LGUI SEMI   &kp SQT
-&kp LCTRL   &kp Z        &kp X        &kp C         &kp V         &kp B        &kp N      &kp M         &kp COMMA     &kp DOT      &kp FSLH         &kp ESC
-                                      &kp LGUI      &mo SYM       &kp SPACE    SMART_NUM  &kp BSPC
-                                                    &mkp MB1      &mkp MB2     &kp ENTER
+&kp Q        &kp W        &kp E         &kp R         &kp T        &kp Y      &kp U         &kp I         &kp O        &kp P
+&hml LGUI A  &hml LALT S  &hml LCTRL D  &hml LSHFT F  &kp G        &kp H      &hmr RSHFT J  &hmr LCTRL K  &hmr LALT L  &hmr LGUI SEMI
+&kp Z        &kp X        &kp C         &kp V         &kp B        &kp N      &kp M         &kp COMMA     &kp DOT      &kp FSLH
+                          &kp LGUI      &mo SYM       &kp SPACE    SMART_NUM  &kp BSPC
+                                        &mkp MB1      &mkp MB2     &kp ENTER
             >;
         };
 
         sym_layer {
             display-name = "Symbols";
             bindings = <
-&trans  &kp EXCL  &kp AT  &kp POUND  &kp DOLLAR  &kp PERCENT    &kp CARET  &kp AMPERSAND  &kp ASTRK     &kp SLASH          &kp BACKSLASH  &trans
-&trans  &par      &brace  &brack     &kp DOT     &kp COLON      &kp UNDER  &kp PIPE       &kp EQUAL     &kp SINGLE_QUOTE   &kp GRAVE      &trans
-&trans  &more     &trans  &trans     &kp COMMA   &kp SEMI       &kp MINUS  &kp PLUS       &kp QUESTION  &kp DOUBLE_QUOTES  &kp TILDE      &trans
-                          &trans     &trans      &trans         &kp DEL    &trans
-                                     &mkp MB1    &mkp MB2       &kp INS
+&kp EXCL  &kp AT  &kp POUND  &kp DOLLAR  &kp PERCENT    &kp CARET  &kp AMPERSAND  &kp ASTRK     &kp SLASH          &kp BACKSLASH
+&par      &brace  &brack     &kp DOT     &kp COLON      &kp UNDER  &kp PIPE       &kp EQUAL     &kp SINGLE_QUOTE   &kp GRAVE
+&more     &trans  &trans     &kp COMMA   &kp SEMI       &kp MINUS  &kp PLUS       &kp QUESTION  &kp DOUBLE_QUOTES  &kp TILDE
+                  &trans     &trans      &trans         &kp DEL    &trans
+                             &mkp MB1    &mkp MB2       &kp INS
             >;
         };
 
         num_layer {
             display-name = "Num";
             bindings = <
-&trans  &kp N1  &kp N2  &kp N3  &kp N4         &kp N5       &trans             &trans           &kp UP      &trans     &trans  &trans
-&trans  &kp N6  &kp N7  &kp N8  &kp N9         &kp N0       &trans             &kp LEFT         &kp DOWN    &kp RIGHT  &trans  &trans
-&trans  &trans  &trans  &trans  &kp LG(PSCRN)  &kp PSCRN    &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &kp C_MUTE  &trans     &trans  &trans
-                        &trans  &trans         &trans       &trans             &trans
-                                &mkp MB1       &mkp MB2     &kp RET
+&kp N1  &kp N2  &kp N3  &kp N4         &kp N5       &trans             &trans           &kp UP      &trans     &trans
+&kp N6  &kp N7  &kp N8  &kp N9         &kp N0       &trans             &kp LEFT         &kp DOWN    &kp RIGHT  &trans
+&trans  &trans  &trans  &kp LG(PSCRN)  &kp PSCRN    &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &kp C_MUTE  &trans     &trans
+                &trans  &trans         &trans       &trans             &trans
+                        &mkp MB1       &mkp MB2     &kp RET
             >;
         };
 
         system_layer {
             display-name = "System";
             bindings = <
-&trans  &sys_reset   &bt BT_CLR  &out OUT_TOG  &trans  &trans    &trans  &kp F7  &kp F8  &kp F9  &kp F12  &trans
-&trans  &bootloader  &bt BT_NXT  &trans        &trans  &trans    &trans  &kp F4  &kp F5  &kp F6  &kp F11  &trans
-&trans  &trans       &bt BT_PRV  &trans        &trans  &trans    &trans  &kp F1  &kp F2  &kp F3  &kp F10  &trans
-                                 &trans        &trans  &trans    &trans  &trans
-                                               &trans  &trans    &trans
+&sys_reset   &bt BT_CLR  &out OUT_TOG  &trans  &trans    &trans  &kp F7  &kp F8  &kp F9  &kp F12
+&bootloader  &bt BT_NXT  &trans        &trans  &trans    &trans  &kp F4  &kp F5  &kp F6  &kp F11
+&trans       &bt BT_PRV  &trans        &trans  &trans    &trans  &kp F1  &kp F2  &kp F3  &kp F10
+                         &trans        &trans  &trans    &trans  &trans
+                                       &trans  &trans    &trans
             >;
         };
     };
